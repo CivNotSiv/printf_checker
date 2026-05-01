@@ -22,6 +22,9 @@
 
 void	test1(void)
 {
+	const char	*tmp;
+
+	tmp = NULL;
 	PRINT("--------CHARACTER TESTS--------\n");
 	PRINT("printed %d\n", PRINT("%c\n", 'A'));
 	PRINT("printed %d\n", PRINT("%c%c%c\n", 'A', 'B', 'C'));
@@ -30,6 +33,7 @@ void	test1(void)
 	PRINT("printed %d\n", PRINT("%s\n", "hello"));
 	PRINT("printed %d\n", PRINT("%s %s\n", "hello", "world"));
 	PRINT("printed %d\n", PRINT("%s\n", ""));
+	PRINT("printed %d\n", PRINT("%s\n", tmp));
 	PRINT("--------NUMBER TESTS--------\n");
 	PRINT("printed %d \n", PRINT("ft %d = %%d\n", INT_MAX));
 	PRINT("printed %d \n", PRINT("ft %d = %%d\n", INT_MIN));
@@ -43,7 +47,6 @@ void	test1(void)
 	PRINT("printed %d \n", PRINT("ft %x = %%x\n", UINT_MAX));
 	PRINT("printed %d \n", PRINT("ft %X = %%X\n", 4098));
 	PRINT("printed %d \n", PRINT("ft %x%X = %%x%%X\n", 255, 255));
-	PRINT("printed %d \n", PRINT("ft %p = %%p\n", NULL));
 }
 
 void	test2(void)
