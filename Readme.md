@@ -24,4 +24,4 @@ void	test2(void)
 	PRINT("printed %d\n", PRINT("%x%x%x\n", 1, 2, 3));
 }
 ```
-improvements, suggestions and (constructive or i'll cry) critisim are welcome
+improvements and suggestions are welcome
